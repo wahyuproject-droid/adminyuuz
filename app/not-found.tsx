@@ -1,0 +1,1 @@
+import Link from"next/link";export default function NotFound(){return <main className="admin-not-found"><span>404</span><h1>Halaman tidak ditemukan</h1><p>Data mungkin sudah dihapus atau tautan tidak valid.</p><Link className="admin-button primary" href="/dashboard">KEMBALI KE DASHBOARD</Link></main>}
